@@ -10,8 +10,7 @@ Numerous people suggested interesting ideas how maybe permissions could be dropp
  - overlayFS
  - limiting syscalls (["whitelist/blacklisting sys_unlink"](https://github.com/akavel/up/issues/13#issuecomment-432905237))
  - ~~"start subprocess in a container" ([via](https://github.com/akavel/up/issues/13#issuecomment-432998259))~~ → for now it seems much too complicated and heavyweight for me for up; up is a small program, I don't see this as a good fit. Also, containers actually are not exactly advised for security. Anyway, see above "namespaces" and "overlayFS", etc.
- - ~~LD_PRELOAD~~
-    - IIUC, this wouldn't trap programs which don't use libc, e.g. any Go program
+ - ~~LD_PRELOAD~~ → IIUC, this wouldn't trap programs which don't use libc, e.g. any Go program
 
 ## Counterarguments
 
