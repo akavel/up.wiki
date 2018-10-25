@@ -13,7 +13,7 @@ Numerous people suggested interesting ideas how maybe permissions could be dropp
  - ❌ ~~LD_PRELOAD~~ → IIUC, this wouldn't trap programs which don't use libc, e.g. any Go program
  - ❔ "seccomp" ([via](https://github.com/akavel/up/issues/8#issuecomment-432869536))
 
-## Counterarguments
+## Discussion, counterarguments
 
 
 > Not all dangerous or undesirable actions necessarily involve modifying the file system -- and I might very well _want_ to execute a command that modifies the file system. ([via](https://github.com/akavel/up/issues/8#issuecomment-432764152))
