@@ -11,7 +11,7 @@ Numerous people suggested interesting ideas how maybe permissions could be dropp
  - ❔ limiting syscalls (["whitelist/blacklisting sys_unlink"](https://github.com/akavel/up/issues/13#issuecomment-432905237)) → see seccomp
  - ❌ ~~"start subprocess in a container" ([via](https://github.com/akavel/up/issues/13#issuecomment-432998259))~~ → for now it seems much too complicated and heavyweight for me for up; up is a small program, I don't see this as a good fit. Also, containers actually are not exactly advised for security. Anyway, see above "namespaces" and "overlayFS", etc. Also, you need to be root to setup a container/namespace.
  - ❌ ~~LD_PRELOAD~~ → IIUC, this wouldn't trap programs which don't use libc, e.g. any Go program
- - ❔ "seccomp" ([via](https://github.com/akavel/up/issues/8#issuecomment-432869536))
+ - ❔ "seccomp" ([via](https://github.com/akavel/up/issues/8#issuecomment-432869536)) → This is usually used for sandboxing to whitelist syscalls, but can be used to reject certain syscalls or reject a syscall if certain flags are set. This could be used to setup a sandbox that rejects all syscalls that modify the filesystem. Note that this is not intercepting syscalls with ptrace but rather loading a filter into the kernel. This doesn't require root privileges like many of the other solutions.
 
 ## Discussion, Counterarguments
 
