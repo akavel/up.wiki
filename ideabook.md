@@ -6,3 +6,4 @@ Please keep bullet points in markdown indented with 1 space ` `. For any ideas l
 
  - detect when running as root (id 0?) and disallow, unless started with option `--sudo-I-know-what-I-am-doing`
  - [[idea: limiting permissions]]
+ - support tailing a file & running grep/etc. on the output on the fly ([via](https://github.com/akavel/up/issues/32))
