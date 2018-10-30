@@ -1,4 +1,4 @@
-# Scrapbook for ideas, inspirations
+# Place for ideas, inspirations
 
 Ideas big and small. May come to fruition, or may not. It's good to stimulate lateral thinking!
 
